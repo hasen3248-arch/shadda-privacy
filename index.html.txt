@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية - شَدّة | Privacy Policy - Shadda</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif; line-height: 1.7; max-width: 760px; margin: 0 auto; padding: 24px; color: #222; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.15em; margin-top: 1.6em; }
+  section { margin-bottom: 48px; } .en { direction: ltr; text-align: left; } .ar { direction: rtl; text-align: right; }
+  hr { border: none; border-top: 1px solid #ddd; margin: 40px 0; } .muted { color: #666; }
+</style>
+</head>
+<body>
+
+<section class="ar" dir="rtl">
+<h1>سياسة الخصوصية لتطبيق شَدّة</h1>
+<p class="muted">آخر تحديث: 12 ديسمبر 2026</p>
+<p>تطبيق <strong>شَدّة - حاسبة نقاط الورق</strong> (com.hussein.shadda) يسجّل نقاط ألعاب الورق: التركس، الكومبلكس، الطرنيب، والكونكان. توضّح هذه الصفحة البيانات التي يستخدمها التطبيق، وأين تُحفظ، وكيف يمكنك حذفها.</p>
+
+<h2>البيانات التي تُدخلها أنت</h2>
+<ul>
+<li>أسماء اللاعبين وألقابهم، والفرق، والنتائج، والتقارير، وقيم النقاط والإعدادات: تكتبها أنت داخل التطبيق.</li>
+<li>صور اللاعبين: تختارها من هاتفك، وتبقى على هاتفك فقط ولا تُرفع إلى أي مكان.</li>
+</ul>
+
+<h2>الحساب (اختياري)</h2>
+<ul>
+<li>يمكنك إنشاء حساب باسم مستخدم وكلمة سر، أو الدخول بحساب Google. يتم ذلك عبر خدمة <strong>Firebase Authentication</strong> من Google. لا نرى كلمة السر، فهي محفوظة لدى Google بشكل مشفّر.</li>
+<li>عند الدخول بحساب Google، نستلم من Google اسمك وبريدك الإلكتروني فقط لتعريف حسابك داخل التطبيق.</li>
+<li>عند وجود حساب، تُحفظ بياناتك (اللاعبون والفرق والنتائج والإعدادات) في قاعدة بيانات <strong>Cloud Firestore</strong> من Google تحت حسابك أنت فقط، ولا يستطيع أي مستخدم آخر قراءتها. الهدف الوحيد هو أن تجد نتائجك على أي هاتف تدخل منه.</li>
+<li>إذا استخدمت التطبيق بدون حساب، تبقى كل البيانات على هاتفك فقط.</li>
+</ul>
+
+<h2>الإعلانات</h2>
+<p>يعرض التطبيق إعلانات من <strong>Google AdMob</strong> (إعلان شريطي، وإعلان عند فتح التطبيق). قد تجمع AdMob معرّف الإعلانات في هاتفك، وعنوان IP، ومعلومات عن الجهاز، لعرض الإعلانات وقياسها ومنع الاحتيال. تتعامل Google مع هذه البيانات وفق <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>. يمكنك إعادة تعيين معرّف الإعلانات أو حذفه من إعدادات هاتفك.</p>
+
+<h2>الإشعارات</h2>
+<ul>
+<li>يرسل التطبيق تذكيرات محلية على هاتفك (مثل تذكير اللعب، وتذكير بلعبة لم تنتهِ). تُجهَّز هذه التذكيرات على الهاتف نفسه.</li>
+<li>لإشعارات التحديثات الجديدة يستخدم التطبيق <strong>Firebase Cloud Messaging</strong> من Google، الذي يستعمل معرّفًا خاصًا بالجهاز لإيصال الإشعار.</li>
+<li>يمكنك إيقاف أي نوع من الإشعارات من إعدادات التطبيق أو من إعدادات الهاتف.</li>
+</ul>
+
+<h2>الدعم والتواصل</h2>
+<p>أزرار الدعم والإبلاغ عن مشكلة واقتراح ميزة تفتح واتساب برسالة جاهزة فيها اسم التطبيق ورقم النسخة. لا يُرسل شيء إلا إذا ضغطت أنت إرسال في واتساب، وتخضع المحادثة لسياسة خصوصية واتساب.</p>
+
+<h2>ما لا نفعله</h2>
+<ul>
+<li>لا نبيع بياناتك لأي جهة.</li>
+<li>لا نشارك بياناتك مع أي جهة غير Google (Firebase وAdMob) للأسباب المذكورة أعلاه.</li>
+<li>لا نطلب موقعك ولا جهات الاتصال.</li>
+</ul>
+
+<h2>حذف بياناتك</h2>
+<ul>
+<li><strong>من داخل التطبيق:</strong> الإعدادات ← احذف حسابي. يُحذف الحساب وكل البيانات المحفوظة فيه نهائيًا.</li>
+<li><strong>بدون حساب:</strong> احذف التطبيق من هاتفك فتُحذف كل البيانات.</li>
+<li><strong>بالمراسلة:</strong> راسلنا على واتساب واطلب الحذف، ونحذف حسابك خلال 30 يومًا.</li>
+</ul>
+
+<h2>الأطفال</h2>
+<p>التطبيق غير موجّه للأطفال دون 13 سنة، ولا نجمع بياناتهم عن قصد.</p>
+
+<h2>الأمان</h2>
+<p>تنتقل البيانات مشفّرة (HTTPS)، وقواعد Firestore تسمح لكل مستخدم بقراءة بياناته وكتابتها فقط.</p>
+
+<h2>التغييرات</h2>
+<p>إذا عدّلنا هذه السياسة، نحدّث التاريخ في أعلى الصفحة.</p>
+
+<h2>التواصل</h2>
+<p>لأي سؤال عن الخصوصية: واتساب <span dir="ltr">+964 751 749 0070</span></p>
+</section>
+
+<hr>
+
+<section class="en" dir="ltr" lang="en">
+<h1>Privacy Policy for Shadda</h1>
+<p class="muted">Last updated: December 12, 2026</p>
+<p><strong>Shadda - Card Score Calculator</strong> (com.hussein.shadda) keeps scores for card games: Trix, Complex, Tarneeb and Konkan. This page explains what data the app uses, where it is stored, and how you can delete it.</p>
+
+<h2>Data you enter</h2>
+<ul>
+<li>Player names and nicknames, teams, scores, reports, point values and settings: you type these in the app.</li>
+<li>Player photos: you pick them from your phone. They stay on your phone only and are never uploaded.</li>
+</ul>
+
+<h2>Account (optional)</h2>
+<ul>
+<li>You can create an account with a username and password, or sign in with Google. This is handled by Google's <strong>Firebase Authentication</strong>. We never see your password; Google stores it encrypted.</li>
+<li>When you sign in with Google, we receive only your name and email address from Google, to identify your account in the app.</li>
+<li>With an account, your data (players, teams, scores and settings) is stored in Google's <strong>Cloud Firestore</strong> under your account only, and no other user can read it. The only purpose is to let you find your scores on any phone you sign in from.</li>
+<li>If you use the app without an account, all data stays on your phone only.</li>
+</ul>
+
+<h2>Ads</h2>
+<p>The app shows ads from <strong>Google AdMob</strong> (a banner ad and an app-open ad). AdMob may collect your device's advertising ID, IP address and device information to show and measure ads and to prevent fraud. Google handles this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can reset or delete your advertising ID in your phone's settings.</p>
+
+<h2>Notifications</h2>
+<ul>
+<li>The app sends local reminders on your phone (such as a play reminder and a reminder about an unfinished game). These are scheduled on the phone itself.</li>
+<li>For new-update notifications, the app uses Google's <strong>Firebase Cloud Messaging</strong>, which uses a device-specific token to deliver the notification.</li>
+<li>You can turn off any type of notification in the app's settings or in your phone's settings.</li>
+</ul>
+
+<h2>Support and contact</h2>
+<p>The support, report-a-problem and suggest-a-feature buttons open WhatsApp with a ready message containing the app name and version. Nothing is sent unless you press send in WhatsApp, and that chat is covered by WhatsApp's privacy policy.</p>
+
+<h2>What we don't do</h2>
+<ul>
+<li>We do not sell your data.</li>
+<li>We do not share your data with anyone other than Google (Firebase and AdMob) for the reasons above.</li>
+<li>We do not ask for your location or contacts.</li>
+</ul>
+
+<h2>Deleting your data</h2>
+<ul>
+<li><strong>In the app:</strong> Settings → Delete my account. The account and all data saved in it are permanently deleted.</li>
+<li><strong>Without an account:</strong> uninstall the app and all data is removed.</li>
+<li><strong>By message:</strong> contact us on WhatsApp and ask for deletion; we will delete your account within 30 days.</li>
+</ul>
+
+<h2>Children</h2>
+<p>The app is not directed at children under 13, and we do not knowingly collect their data.</p>
+
+<h2>Security</h2>
+<p>Data is transferred encrypted (HTTPS), and Firestore rules let each user read and write only their own data.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy, we will update the date at the top of this page.</p>
+
+<h2>Contact</h2>
+<p>For any privacy question: WhatsApp +964 751 749 0070</p>
+</section>
+
+</body>
+</html>
